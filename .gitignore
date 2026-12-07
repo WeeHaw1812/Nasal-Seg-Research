@@ -1,0 +1,38 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Medical imaging datasets
+dataset/
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+
+# Experiment outputs and reports
+reports/
+experiments/results/
+*.log
+
+# Model checkpoints and large files
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npy
+*.npz
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+# Cloned external repositories
+repositories/
