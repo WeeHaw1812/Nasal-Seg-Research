@@ -36,3 +36,6 @@ Thumbs.db
 *.bak
 # Cloned external repositories
 repositories/
+# Research backups and audit archives
+/backups/
+/NasalSeg_Code_Audit.zip
